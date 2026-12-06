@@ -7,7 +7,7 @@ SWEP.Primary.DefaultClip = 9999 // Aquí con DefaultClip decimos cuanto munició
 SWEP.Primary.TakeAmmo = 1 // con TakeAmmo decimos cuanta munición utilizamos cada vez que disparamos
 SWEP.Primary.ClipSize = 9999 // cuanta munición tiene el cargador del primer cañon
 SWEP.Secondary.ClipSize = 9999 // cuanta munición tiene el cargador del segundo cañon
-SWEP.Secondary.DefaultClip = 9999
+SWEP.Secondary.DefaultClip = 9999 // cuanta municioón tiene de primeras cuando cojes el arma el segundo cañon
 SWEP.Primary.Recoil = 90 // cuanto retroceso tiene el fuego primario
 SWEP.Secondary.NumberofShots = 10
 SWEP.Secondary.Sound = "weapons/goofy_ahh.wav"
@@ -23,7 +23,7 @@ function SWEP:PrimaryAttack() // acabo de entender una cosa importantisima y es 
     else
         print("no se ha podido atacar ni emitir el sónido")
         return false
-    end // cierra todo el stack del primer if con el else
+    end
 end
 
 function SWEP:SecondaryAttack() // este es igual que el primer hook solo que en vez de ir por el primer ataque/cañon va por el segundo cañon
