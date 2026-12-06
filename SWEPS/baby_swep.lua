@@ -16,12 +16,15 @@ function SWEP:PrimaryAttack() // acabo de entender una cosa importantisima y es 
     if self:CanPrimaryAttack() then // acceder al método con : al primer ataque
         print("ataque")
         if self:EmitSound(self.Primary.Sound) then // Emitsound emite el sonido pasandole como parámetro la variable // hay otra cosa y es que cuando ya sea en una Wiki o en documentación no te pone lo que devuelve pobablemente devuelve nulo // y otra cosa que me ha llamado la atención es que aquí puedes crear funciones es decir puedes crear una mecánica nueva pero de normal usas mecánicas que defines pero también puedes usar funciones que te dán el framework hecho para que lo completes tu con la lógica // can primary CanPrimaryAttack devuelve bool es decir: https://web.archive.org/web/20261019032625/https://wiki.facepunch.com/gmod/WEAPON:CanPrimaryAttack
-            print("se ha podido emitir el sonido")
-        end // cierra el segundo if
+            print("se ha podido emitir el sonido '1' ")
+
+        else
+            print("no se ha podido emitir el sónido '1' ") // en caso de que salte estos print's puede ser o por un mal flujo o por que no están los audios en los archivos
+        end
     return true
 
     else
-        print("no se ha podido atacar ni emitir el sónido")
+        print("no se ha podido atacar ni emitir el sónido '1' ")
         return false
     end
 end
@@ -29,10 +32,8 @@ end
 function SWEP:SecondaryAttack() // este es igual que el primer hook solo que en vez de ir por el primer ataque/cañon va por el segundo cañon
     if self:CanSecondaryAttack() then
         print("ataque '2' ")
-        if self.Secondary.ClipSize == 9999 then
             if self:EmitSound(self.Secondary.Sound) then // al emitir un sónido no me ha dejado lo siguiente que muestra Garry's (*** Invalid sample rate (48000) for sound 'weapons\soy_bien_peruano.wav', must be 44100, 22050 or 11025.) // dice que tiene una frequencia de muestreo leido de: "https://osgmod.com/en/help/gmod-sounds-supported-formats" 48000 por el sonido y que es invalido y que el sónido necesita una frequencia de muestreo de: 44100, 22050 o 11025 // he probado con un sonido más corto y sale lo mismo: (*** Invalid sample rate (48000) for sound 'weapons\goofy_ahh.wav', must be 44100, 22050 or 11025.) // para entender que es una sequencia de muestreo es básicamente un sample es decir una pista y lo que haces con eso es calcular que frequencia tiene ese sample es decir voz = v, guitarra = g, bajo = b, mix = m si quisieramos sumar todo por ejemplo seria algo así: m[num] = v[num] + g[num] + b[num] a eso igualmente le podemos sumar, restar, dividir o multiplicar dependiendo del sample 
                 print("se ha podido emitir el sónido '2' ")
-            end
 
             else
                 print("no se ha podido emitir el sónido '2' ")
