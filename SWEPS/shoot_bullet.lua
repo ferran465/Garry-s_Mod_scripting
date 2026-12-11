@@ -3,11 +3,12 @@ SWEP.Primary.DefaultClip = 400
 function SWEP:PrimaryAttack()
 if self:CanPrimaryAttack() then
     if self:ShootBullet(999, 100) then // le pasamos los valores de damage y num_bullet
-    print("shoot", CanPrimaryAttack) // shoot --> nil// devuelve nil el método CanPrimaryAttack()
+    print("shoot")
+    return true
     end
 else
     print("no shoot")
-
+    return false
 end
 
 
@@ -23,9 +24,9 @@ bullet.damage = damage // en la documentación: [https://web.archive.org/web/202
 bullet.num_bullet = num_bullet
 
 if self:FireBullets(bullet) then
-    print("se ha podido disparar", FireBullets)
+    print("se ha podido disparar")
 else
-    print("no se ha podido disparar", FireBullets)
+    print("no se ha podido disparar")
 
 end
 
