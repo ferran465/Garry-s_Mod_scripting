@@ -32,7 +32,7 @@ function SWEP:SecondaryAttack() // este es igual que el primer hook solo que en 
         print("ataque '2' ")
             self:EmitSound(self.Secondary.Sound) // al emitir un sónido no me ha dejado lo siguiente que muestra Garry's (*** Invalid sample rate (48000) for sound 'weapons\soy_bien_peruano.wav', must be 44100, 22050 or 11025.) // dice que tiene una frequencia de muestreo leido de: "https://osgmod.com/en/help/gmod-sounds-supported-formats" 48000 por el sonido y que es invalido y que el sónido necesita una frequencia de muestreo de: 44100, 22050 o 11025 // he probado con un sonido más corto y sale lo mismo: (*** Invalid sample rate (48000) for sound 'weapons\goofy_ahh.wav', must be 44100, 22050 or 11025.) // para entender que es una sequencia de muestreo es básicamente un sample es decir una pista y lo que haces con eso es calcular que frequencia tiene ese sample es decir voz = v, guitarra = g, bajo = b, mix = m si quisieramos sumar todo por ejemplo seria algo así: m[num] = v[num] + g[num] + b[num] a eso igualmente le podemos sumar, restar, dividir o multiplicar dependiendo del sample 
             print("se ha podido emitir el sónido '2' ")
-            self:ShootBullet(900, 100)
+            self:ShootBullet(1500, 200)
             print("se ha podido disparar '2' ")
     return true
 
