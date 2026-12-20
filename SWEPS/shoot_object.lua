@@ -2,7 +2,7 @@
 
 // == comentario explicativo
 
-SWEP.PrintName = "shoot_chair.lua"
+SWEP.PrintName = "shoot_object"
 SWEP.Primary.Damage = 10
 SWEP.Primary.DefaultClip = 9999
 SWEP.ViewModelFOV = 70
