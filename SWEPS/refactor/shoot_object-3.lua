@@ -23,7 +23,7 @@ function SWEP:PrimaryAttack()
         if physics_object:IsValid() then // con IsValid comprueba si el objeto es valido o no // https://wiki.facepunch.com/gmod/PhysCollide:IsValid (Devuelve 1 booleano Es válido o no.)
             print("es valido el objeto")
             physics_object:ApplyForceCenter()
-
+            /// hay que acabar está parte
         else
             print("el objeto no es válido")
 
