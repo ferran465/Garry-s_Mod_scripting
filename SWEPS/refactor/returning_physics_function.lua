@@ -1,3 +1,0 @@
-entity = ents.Create("prop_physics")
-physics = entity:GetPhysicsObjectNum(10) // nil // necesita de unas físicas fantasmas creadas para poder usarlas si no muestra este error que nos dice que estamos intentando llamar a la función sin ningúna cosa antes creada para poder darle físicas etc..., etc..., [ERROR] lua/weapons/returning_physics_function.lua:1: attempt to call global 'GetPhysicsObjectNum' (a nil value)1. unknown - lua/weapons/returning_physics_function.lua:1
-print(physics)
