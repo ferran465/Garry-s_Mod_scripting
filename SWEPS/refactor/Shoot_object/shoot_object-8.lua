@@ -32,7 +32,7 @@ function SWEP:PrimaryAttack()
                 print("es valido el objeto")
                 local shooting_lenght = position_on_looking_at.HitPos:Length() // grácias a que la IA me dio la parte de la wiki de: "https://gmodwiki.com/Structures/TraceResult" después de estár mirando horas a la pantalla sin saber que era HitPos ahora puedo saber que es cada cosa a traves de la tabla de la wiki: (TraceResult) // creo que después de algunas horas he entendido HitPos sirve para saber La posición en la que ha acabado el objeto 
                     print(shooting_lenght)
-                if shooting_lenght == HitNonWorld then
+                if shooting_lenght ~= Hit then // Hit indica cuando no se ha golpeado a nada
                     print("no se ha podido dar un trazado del disparo: ", shooting_lenght)
                 else
                     local apply_force = physics_object:ApplyForceCenter(self.Owner:GetAimVector():GetNormalized(), math.pow(shooting_lenght, 100)) // aquí pondremos GetAimVector para que sepa donde disparamos y con GetNormalized devuelve por defecto la longitud del vector base que en este caso es 1 "https://wiki.facepunch.com/gmod/Vector:GetNormalized" pero también lo podemos modificar con "https://wiki.facepunch.com/gmod/Vector:Length", "https://wiki.facepunch.com/gmod/Global.Vector", "https://wiki.facepunch.com/gmod/Vector" /// tengo que mirar como aplicar la fuerza al disparar: "https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexbc4f.html" con math.pow lo que haremos será calcular dos vectores para elevarlos es decir x^y
