@@ -1,0 +1,6 @@
+"https://wiki.facepunch.com/gmod/WEAPON:GetViewModelPosition"
+
+///[ERROR] lua/weapons/change_skin_swep.lua:13: bad argument #1 to 'RotateAroundAxis' (Vector expected, got no value)
+///  1. RotateAroundAxis - [C]:-1
+///   2. func - lua/weapons/change_skin_swep.lua:13
+///    3. unknown - gamemodes/base/gamemode/cl_init.lua:564 (x6641)
