@@ -7,16 +7,13 @@ SWEP.Primary.Automatic = true
 SWEP.Primary.Recoil = 1000
 SWEP.Primary.ClipSize = 9999
 SWEP.Primary.DefaultClip = 9999
-/// SWEP.IronSightsPos = Vector(9.49, 10.5, -12.371) // x, y, z de momento no lo utilizo veré como aplico la posición
 
 function SWEP:GetViewModelPosition(pos, ang)
-    /// local position = self.IronSightsPos
     local rotacion_ang_arriba = ang:RotateAroundAxis(ang:Up(), 1) // devuelve hacia arriba pero en este caso mueve hacia la derecha por la posición en la que está orientada el bebe grácias a https://wiki.facepunch.com/gmod/PhysObj:RotateAroundAxis que nos permite rotar con la función de: RotateAroundAxis pasandole un argumento como el parámetro dado en la función para ver la posición del modelo 
     local rotacion_ang_adelante = ang:RotateAroundAxis(ang:Forward(), 1) // esto mueve hacia delante pero en este caso lo rota hacia el lado derecho y izquierdo si lo restas grácias a https://wiki.facepunch.com/gmod/PhysObj:RotateAroundAxis que nos permite rotar con la función de: RotateAroundAxis pasandole un argumento como el parámetro dado en la función para ver la posición del modelo
     local rotacion_ang_derecha = ang:RotateAroundAxis(ang:Right(), -110) // esto lo que hace es mover hacia la derecha pero lo rota hacia delante y lo restamos para que no esté detrás de nuestro cuerpo grácias a https://wiki.facepunch.com/gmod/PhysObj:RotateAroundAxis que nos permite rotar con la función de: RotateAroundAxis pasandole un argumento como el parámetro dado en la función para ver la posición del modelo
 
     return pos, ang // aplicamos con un return los parámetros dados en la función
-    /// local mult = 1.0
 
 end
 
