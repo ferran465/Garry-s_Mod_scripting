@@ -17,7 +17,7 @@ function SWEP:GetViewModelPosition(pos, ang)
 
 end
 
-
+/// tengo que ver como cambiar el tamaño del arma y si hace falta la posición aunque con los angulos que he puesto diria que si se puede ver bien aunque tapa un poco la vista
 
 function SWEP:PrimaryAttack()
     self:CanPrimaryAttack()
